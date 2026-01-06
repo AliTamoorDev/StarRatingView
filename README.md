@@ -7,7 +7,7 @@
 
 A beautiful, customizable, and interactive star rating component for SwiftUI. Perfect for displaying product ratings, user reviews, or collecting user feedback in your iOS applications.
 
-![StarRatingView Demo](https://via.placeholder.com/600x200/FFFFFF/000000?text=Star+Rating+View+Demo)
+SPM Link: https://github.com/yourusername/StarRatingView.git
 
 ## Features
 
@@ -17,7 +17,6 @@ A beautiful, customizable, and interactive star rating component for SwiftUI. Pe
 - 🎯 **Precise Touch Handling** - Supports tap and drag gestures for smooth interactions
 - 📱 **SwiftUI Native** - Built with modern SwiftUI for seamless integration
 - 🚀 **Lightweight** - Zero dependencies, pure Swift implementation
-- ♿ **Accessible** - Designed with accessibility in mind
 
 ## Requirements
 
@@ -327,15 +326,6 @@ Contributions are welcome! Please feel free to submit a Pull Request. For major 
 4. Push to the branch (`git push origin feature/AmazingFeature`)
 5. Open a Pull Request
 
-## Testing
-
-Run tests using Xcode:
-
-```bash
-swift test
-```
-
-Or in Xcode: **Product > Test** (⌘U)
 
 ## License
 

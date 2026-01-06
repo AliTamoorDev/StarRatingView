@@ -1,6 +1,6 @@
 # StarRatingView
 
-[![Swift Version](https://img.shields.io/badge/Swift-6.1-orange.svg)](https://swift.org)
+[![Swift Version](https://img.shields.io/badge/Swift-5.8-orange.svg)](https://swift.org)
 [![Platform](https://img.shields.io/badge/Platform-iOS%2015.0+-lightgrey.svg)](https://developer.apple.com/ios/)
 [![SPM Compatible](https://img.shields.io/badge/SPM-compatible-brightgreen.svg)](https://swift.org/package-manager/)
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
@@ -22,7 +22,7 @@ A beautiful, customizable, and interactive star rating component for SwiftUI. Pe
 ## Requirements
 
 - iOS 15.0+
-- Swift 6.1+
+- Swift 5.8+
 - Xcode 14.0+
 
 ## Installation
